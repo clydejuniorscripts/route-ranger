@@ -2,6 +2,8 @@
 
 Made by **Clyde Junior** (@clydejuniorscripts). Play it free: https://clydejuniorscripts.itch.io/route-ranger
 
+Follow me on X: [@clydejuniordev](https://x.com/clydejuniordev)
+
 You don't battle. You're a Ranger keeping one Johto route alive for a whole year: 12 species, a real food web, and a crisis every season.
 
 ## Watch the trailer
