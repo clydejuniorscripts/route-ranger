@@ -4,6 +4,21 @@ Made by **Clyde Junior** (@clydejuniorscripts). Play it free: https://clydejunio
 
 You don't battle. You're a Ranger keeping one Johto route alive for a whole year: 12 species, a real food web, and a crisis every season.
 
+## Watch the trailer
+
+[![Route Ranger trailer (click to watch on YouTube)](docs/media/trailer.jpg)](https://www.youtube.com/watch?v=3xeHg440bXU)
+
+*Click the picture to watch the trailer on YouTube.*
+
+## Screenshots
+
+<p>
+<img src="docs/media/spring.jpg" width="49%" alt="Spring on the route">
+<img src="docs/media/outbreak.jpg" width="49%" alt="A bug outbreak crisis with the HUD">
+<img src="docs/media/winter.jpg" width="49%" alt="Winter woods">
+<img src="docs/media/results.jpg" width="49%" alt="End-of-year results">
+</p>
+
 These are the full project files so you can run it, pull it apart and make your own version. Free to learn from and build on for non-commercial fan projects. Please credit Clyde Junior (see LICENSE.txt).
 
 ## Run it
